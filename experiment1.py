@@ -1,4 +1,4 @@
-num1=10
+num1=9
 num2=14
 num3=12
 #to take three numbers from user
