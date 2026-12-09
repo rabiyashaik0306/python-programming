@@ -1,0 +1,10 @@
+my_list = [1, 2, 3, 4, 5]
+
+my_list.append(6)
+print("After addition:", my_list)
+
+my_list.insert(2, 10)
+print("After insertion:", my_list)
+
+sliced_list = my_list[1:4]
+print("After slicing:", sliced_list)
